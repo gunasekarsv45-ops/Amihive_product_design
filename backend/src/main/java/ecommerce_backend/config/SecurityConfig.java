@@ -63,7 +63,8 @@ public class SecurityConfig {
             "https://ecom.app.amihive.com",
 
             // Deployed frontend (Netlify)
-            "https://amihive.netlify.app"
+            "https://amihive.netlify.app",
+            "https://amihiveecom.netlify.app"
         ));
 
         config.setAllowedMethods(List.of(
