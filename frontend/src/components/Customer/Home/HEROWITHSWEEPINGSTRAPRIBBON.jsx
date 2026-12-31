@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { homeService } from "../../../services/customer/homeService";
+import { homeService } from "../../../services/Customer/homeService";
 
 const SLIDE_MS = 6500;
 const TICKS = 24;
