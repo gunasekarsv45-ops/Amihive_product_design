@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 60" fill="none">
+  <!-- TAG Shield (Green) -->
+  <path d="M68 6H92L97 18H63L68 6Z" fill="#008855"/>
+  <text x="80" y="15" font-family="'Arial Black', sans-serif" font-weight="900" font-size="7" fill="#ffffff" letter-spacing="1" text-anchor="middle">TAG</text>
+  <!-- HEUER Shield (Red) -->
+  <path d="M63 18H97L92 30L80 34L68 30L63 18Z" fill="#E2231A"/>
+  <text x="80" y="27" font-family="'Arial Black', sans-serif" font-weight="900" font-size="6.5" fill="#ffffff" letter-spacing="0.5" text-anchor="middle">HEUER</text>
+  <!-- TAG HEUER Text -->
+  <text x="80" y="46" font-family="'Arial Black', 'Helvetica Neue', sans-serif" font-weight="900" font-size="11" fill="#111111" letter-spacing="1.5" text-anchor="middle">TAGHeuer</text>
+  <text x="80" y="54" font-family="Arial, sans-serif" font-weight="bold" font-size="5" fill="#666666" letter-spacing="1" text-anchor="middle">SWISS AVANT-GARDE SINCE 1860</text>
+</svg>

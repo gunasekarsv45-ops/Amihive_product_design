@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 60" fill="none">
+  <!-- Titan Diamond Emblem -->
+  <g fill="#008080">
+    <path d="M80 6L88 20L80 34L72 20Z"/>
+    <path d="M80 12L85 20L80 28L75 20Z" fill="#ffffff" fill-opacity="0.3"/>
+    <circle cx="80" cy="20" r="1.5" fill="#ffffff"/>
+  </g>
+  <!-- TITAN Text -->
+  <text x="80" y="47" font-family="'Century Gothic', 'Tw Cen MT', Arial, sans-serif" font-weight="bold" font-size="14" fill="#111111" letter-spacing="5" text-anchor="middle">TITAN</text>
+  <text x="80" y="56" font-family="Arial, sans-serif" font-weight="600" font-size="6" fill="#888888" letter-spacing="2" text-anchor="middle">COMPANY</text>
+</svg>

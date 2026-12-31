@@ -1,0 +1,139 @@
+package ecommerce_backend.dto;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+
+public class BannerRequest {
+
+    private String title;
+    private String imageUrl;
+    private String placement;
+    private LocalDate startDate;
+    private LocalDate endDate;
+    private String status;
+    private String linkUrl;
+    private String device;
+    private String campaign;
+
+    // Customer home page text + display fields (stored in the banners table)
+    private String subtitle;
+    private String ctaText;
+    private Integer sortOrder;
+    private Boolean showCountdown;
+    private LocalDateTime countdownEndsAt;
+
+    public BannerRequest() {
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
+    }
+
+    public String getImageUrl() {
+        return imageUrl;
+    }
+
+    public void setImageUrl(String imageUrl) {
+        this.imageUrl = imageUrl;
+    }
+
+    public String getPlacement() {
+        return placement;
+    }
+
+    public void setPlacement(String placement) {
+        this.placement = placement;
+    }
+
+    public LocalDate getStartDate() {
+        return startDate;
+    }
+
+    public void setStartDate(LocalDate startDate) {
+        this.startDate = startDate;
+    }
+
+    public LocalDate getEndDate() {
+        return endDate;
+    }
+
+    public void setEndDate(LocalDate endDate) {
+        this.endDate = endDate;
+    }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
+    public String getLinkUrl() {
+        return linkUrl;
+    }
+
+    public void setLinkUrl(String linkUrl) {
+        this.linkUrl = linkUrl;
+    }
+
+    public String getDevice() {
+        return device;
+    }
+
+    public void setDevice(String device) {
+        this.device = device;
+    }
+
+    public String getCampaign() {
+        return campaign;
+    }
+
+    public void setCampaign(String campaign) {
+        this.campaign = campaign;
+    }
+
+    public String getSubtitle() {
+        return subtitle;
+    }
+
+    public void setSubtitle(String subtitle) {
+        this.subtitle = subtitle;
+    }
+
+    public String getCtaText() {
+        return ctaText;
+    }
+
+    public void setCtaText(String ctaText) {
+        this.ctaText = ctaText;
+    }
+
+    public Integer getSortOrder() {
+        return sortOrder;
+    }
+
+    public void setSortOrder(Integer sortOrder) {
+        this.sortOrder = sortOrder;
+    }
+
+    public Boolean getShowCountdown() {
+        return showCountdown;
+    }
+
+    public void setShowCountdown(Boolean showCountdown) {
+        this.showCountdown = showCountdown;
+    }
+
+    public LocalDateTime getCountdownEndsAt() {
+        return countdownEndsAt;
+    }
+
+    public void setCountdownEndsAt(LocalDateTime countdownEndsAt) {
+        this.countdownEndsAt = countdownEndsAt;
+    }
+}

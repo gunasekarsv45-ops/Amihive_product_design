@@ -1,0 +1,27 @@
+# Netlify Configuration for amihive-ecom-admin (Vite + React)
+
+[build]
+  # Build command
+  command = "npm run build"
+
+  # Publish directory
+  # Note: vite.config.js is configured with outDir: "build" (not Vite's default "dist")
+  publish = "build"
+
+[build.environment]
+  # Ensure Node.js 20 LTS is used for Vite 6 and React 19
+  NODE_VERSION = "20"
+
+# SPA Client-Side Routing:
+# Redirect all incoming requests to index.html with a 200 status code
+# so React Router handles navigation on page reload / deep links
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Cache static assets for better performance
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 60" fill="none">
+  <!-- Rolex Crown -->
+  <g fill="#A37E2C">
+    <circle cx="56" cy="12" r="2.2"/>
+    <circle cx="68" cy="7" r="2.2"/>
+    <circle cx="80" cy="5" r="2.4"/>
+    <circle cx="92" cy="7" r="2.2"/>
+    <circle cx="104" cy="12" r="2.2"/>
+    <path d="M57 14.5L65 24L72 10.5L78.5 24.5L80 7L81.5 24.5L88 10.5L95 24L103 14.5L98 28.5H62L57 14.5Z"/>
+    <path d="M63 30.5H97V32.5H63V30.5Z"/>
+  </g>
+  <!-- ROLEX text -->
+  <text x="80" y="52" font-family="'Times New Roman', Times, serif" font-weight="bold" font-size="20" fill="#006039" letter-spacing="4" text-anchor="middle">ROLEX</text>
+</svg>

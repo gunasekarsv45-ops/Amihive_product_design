@@ -1,0 +1,9 @@
+export { default as PaymentsHeader } from './PaymentsHeader';
+export { default as PaymentsPageContent } from './PaymentsPageContent';
+export { default as PaymentsContent } from './PaymentsContent';
+export { default as PaymentsNav } from './PaymentsNav';
+export { default as PaymentsWalletCard } from './PaymentsWalletCard';
+export { default as PaymentsSavedCards } from './PaymentsSavedCards';
+export { default as PaymentsSavedUpi } from './PaymentsSavedUpi';
+export { default as PaymentsFooter } from './PaymentsFooter';
+export { default as PaymentsToast } from './PaymentsToast';

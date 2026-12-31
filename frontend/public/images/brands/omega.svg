@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 60" fill="none">
+  <!-- Omega Symbol -->
+  <path d="M72 32H67C67 24.8 72.8 19 80 19C87.2 19 93 24.8 93 32H88C88 27.6 84.4 24 80 24C75.6 24 72 27.6 72 32ZM64 33.5H74V36H64V33.5ZM86 33.5H96V36H86V33.5Z" fill="#111111"/>
+  <!-- OMEGA Text -->
+  <text x="80" y="52" font-family="'Futura', 'Helvetica Neue', Arial, sans-serif" font-weight="bold" font-size="14" fill="#111111" letter-spacing="4" text-anchor="middle">OMEGA</text>
+</svg>

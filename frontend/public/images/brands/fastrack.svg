@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" fill="none">
+  <!-- Fastrack Chevron -->
+  <path d="M78 8L88 18L76 26L82 26L94 18L84 8Z" fill="#FF5722"/>
+  <!-- fastrack text -->
+  <text x="80" y="42" font-family="'Arial Black', 'Helvetica Neue', sans-serif" font-weight="900" font-style="italic" font-size="16" fill="#111111" letter-spacing="1" text-anchor="middle">fastrack</text>
+</svg>
